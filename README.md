@@ -63,7 +63,7 @@ The project follows a structured Big Data processing pipeline:
 
 ### Architecture Diagram
 
-![Big Data Marketing Analytics Architecture](architecture/Proposed Solution Architecture.png)
+![Proposed Solution Architecture](architecture/Proposed%20Solution%20Architecture.png)
 
 ## Implementation & Analysis
 
@@ -163,7 +163,7 @@ It supports more informed marketing budget allocation, platform selection, campa
 ## Repository Structure
 
 ```text
-Big-Data-Marketing-Campaign-Analytics/
+Big-Data-Based-Marketing-Campaign-Analytics-Client-Performance-Insights/
 │
 ├── README.md
 │
@@ -171,7 +171,7 @@ Big-Data-Marketing-Campaign-Analytics/
 │   └── marketing_campaign_dataset.csv
 │
 ├── architecture/
-│   └── solution_architecture.png
+│   └── Proposed Solution Architecture.png
 │
 └── outputs/
     ├── dataset_generation.png
