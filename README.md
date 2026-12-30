@@ -63,7 +63,7 @@ The project follows a structured Big Data processing pipeline:
 
 ### Architecture Diagram
 
-![Big Data Marketing Analytics Architecture](architecture/solution_architecture.png)
+![Big Data Marketing Analytics Architecture](architecture/Proposed Solution Architecture.png)
 
 ## Implementation & Analysis
 
