@@ -61,6 +61,10 @@ The project follows a structured Big Data processing pipeline:
 4. **Data Analysis:** Load campaign data into Apache Hive and execute HiveQL queries to generate business insights.
 5. **Data Retrieval:** Store campaign records in Apache HBase using `campaign_id` as the row key for efficient retrieval.
 
+### Architecture Diagram
+
+![Big Data Marketing Analytics Architecture](architecture/solution_architecture.png)
+
 ## Implementation & Analysis
 
 ### 1. HDFS – Distributed Storage
@@ -105,39 +109,33 @@ The project follows a structured Big Data processing pipeline:
 
 ## Project Outputs
 
-The following screenshots demonstrate the implementation workflow, HDFS storage, distributed processing, analytical results, and HBase operations.
+The following implementation screenshots demonstrate the complete workflow, including dataset generation, HDFS storage, distributed processing, SQL-based analytics, and HBase record retrieval.
 
 ### 1. Dataset Generation & HDFS Ingestion
 
-![Dataset Generation](outputs/dataset_generation.png)
-
-![HDFS Ingestion](outputs/hdfs_ingestion.png)
+- [Dataset Generation](outputs/dataset_generation.png)
+- [HDFS Ingestion](outputs/hdfs_ingestion.png)
 
 ### 2. HDFS Verification
 
-![HDFS Input Dataset](outputs/hdfs_namenode_input.png)
-
-![HDFS Pig Output Directories](outputs/hdfs_pig_output_directories.png)
+- [HDFS Input Dataset](outputs/hdfs_namenode_input.png)
+- [HDFS Pig Output Directories](outputs/hdfs_pig_output_directories.png)
 
 ### 3. Apache Pig & MapReduce Processing
 
-![Pig Execution](outputs/pig_execution.png)
-
-![Pig Outputs](outputs/pig_outputs.png)
+- [Pig Execution](outputs/pig_execution.png)
+- [Pig Processing Outputs](outputs/pig_outputs.png)
 
 ### 4. Apache Hive Analytics
 
-![Hive Database](outputs/hive_database.png)
-
-![Hive Analytics](outputs/hive_analytics.png)
-
-![Platform Analysis](outputs/platform_analysis.png)
-
-![Client Analysis](outputs/client_analysis.png)
+- [Hive Database Creation](outputs/hive_database.png)
+- [Hive Analytical Queries](outputs/hive_analytics.png)
+- [Platform Performance Analysis](outputs/platform_analysis.png)
+- [Client Budget & Conversion Analysis](outputs/client_analysis.png)
 
 ### 5. Apache HBase Operations
 
-![HBase Operations](outputs/hbase_operations.png)
+- [HBase Put, Get, Scan & Count Operations](outputs/hbase_operations.png)
 
 ## Key Outcomes
 
